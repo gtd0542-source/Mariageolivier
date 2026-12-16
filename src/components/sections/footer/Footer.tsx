@@ -1,5 +1,6 @@
 import { MapPin, Mail } from "lucide-react";
 import { couple, footer, practicalInfo } from "@/data/content";
+import { FestiveFooterWish } from "@/components/animations/FestiveTouches";
 
 export function Footer() {
   return (
@@ -32,6 +33,8 @@ export function Footer() {
             {footer.thankYou}
           </div>
         </div>
+
+        <FestiveFooterWish />
 
         <div className="mt-12 border-t border-ivory/15 pt-6 text-center font-body text-xs uppercase tracking-[0.15em] text-ivory/50">
           {couple.fullNames} · {couple.weddingDateLabel}

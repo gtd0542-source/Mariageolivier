@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { couple, intro } from "@/data/content";
 import { FloatingPetals } from "@/components/animations/FloatingPetals";
+import { FestiveIntroLine } from "@/components/animations/FestiveTouches";
 
 export function IntroScreen() {
   const [visible, setVisible] = useState(true);
@@ -49,6 +50,8 @@ export function IntroScreen() {
             >
               {couple.bride[0]} &amp; {couple.groom[0]}
             </motion.div>
+
+            <FestiveIntroLine />
 
             <motion.p
               className="max-w-md font-display text-lg italic text-ivory/90 sm:text-xl"

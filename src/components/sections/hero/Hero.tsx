@@ -6,6 +6,7 @@ import { useRef } from "react";
 import { ChevronDown } from "lucide-react";
 import { couple, hero } from "@/data/content";
 import { images } from "@/data/images";
+import { FestiveBadge, FestiveSky } from "@/components/animations/FestiveTouches";
 import { Countdown } from "./Countdown";
 
 export function Hero() {
@@ -45,8 +46,10 @@ export function Hero() {
         className="absolute inset-0 bg-charcoal"
         style={{ opacity: overlayOpacity }}
       />
+      <FestiveSky />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center px-6 text-center text-ivory">
+        <FestiveBadge />
         <motion.p
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}

@@ -54,6 +54,17 @@ h1, h2, h3, h4, .font-display {
   text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
 }
 
+/* ── Période de fêtes (décembre) ── */
+@keyframes festive-twinkle {
+  0%, 100% { opacity: 0.35; transform: scale(0.75) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.1) rotate(20deg); }
+}
+.festive-twinkle {
+  animation: festive-twinkle 3.2s ease-in-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
 /* ── react-phone-number-input ── */
 .phone-input-wrapper {
   display: flex;

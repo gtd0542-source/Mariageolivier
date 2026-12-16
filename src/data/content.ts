@@ -204,6 +204,15 @@ export const footer = {
     "Merci de faire partie de ce moment unique. Nous avons hâte de célébrer avec vous.",
 };
 
+// Habillage « période de fêtes » : s'active automatiquement pendant les mois listés
+// (numéros de mois, 12 = décembre), selon la date du visiteur. Aperçu hors saison : ?fetes=1
+export const festive = {
+  months: [12],
+  badge: "Joyeuses fêtes",
+  introLine: "Joyeuses fêtes de fin d'année",
+  footerWish: "Céline & Olivier vous souhaitent de joyeuses fêtes et une merveilleuse année 2027.",
+};
+
 export const whatsapp = {
   countryCode: "237",
 };
