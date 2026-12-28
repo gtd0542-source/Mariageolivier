@@ -79,7 +79,7 @@ export const accommodation = {
       id: "standard",
       name: "Chambre Standard",
       description:
-        "[PLACEHOLDER] Description de la chambre standard — confort essentiel dans un cadre apaisant.",
+        "Confort essentiel dans un cadre apaisant.",
       capacity: "2 personnes",
       price: "50 000 FCFA / nuit",
       amenities: ["Lit double", "Salle de bain privée", "Climatisation", "Wi-Fi"],
@@ -88,7 +88,7 @@ export const accommodation = {
       id: "premium",
       name: "Chambre Premium",
       description:
-        "[PLACEHOLDER] Description de la chambre premium — plus d'espace et de raffinement.",
+        "Plus d'espace et de raffinement.",
       capacity: "2-3 personnes",
       price: "50 000 FCFA / nuit",
       amenities: ["Lit king size", "Coin salon", "Climatisation", "Wi-Fi", "Vue jardin"],
@@ -98,7 +98,7 @@ export const accommodation = {
       name: "Suite",
       soldOut: true,
       description:
-        "[PLACEHOLDER] Description de la suite — l'expérience la plus exclusive du complexe.",
+        "L'expérience la plus exclusive du complexe.",
       capacity: "2-4 personnes",
       price: "80 000 FCFA / nuit",
       amenities: ["Chambre + salon séparés", "Baignoire", "Climatisation", "Wi-Fi", "Terrasse privée"],
