@@ -163,8 +163,8 @@ export function AccommodationForm({ selectedRoom }: { selectedRoom: string }) {
           className="rounded-lg border border-sand bg-white px-4 py-3 font-body text-charcoal outline-none transition-colors focus:border-sage focus-visible:ring-2 focus-visible:ring-sage/50"
         >
           {accommodation.categories.map((cat) => (
-            <option key={cat.id} value={cat.name}>
-              {cat.name}
+            <option key={cat.id} value={cat.name} disabled={cat.soldOut}>
+              {cat.soldOut ? `${cat.name} (complet)` : cat.name}
             </option>
           ))}
         </select>

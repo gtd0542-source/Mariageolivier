@@ -43,6 +43,7 @@ export function Accommodation() {
               amenities={cat.amenities}
               image={roomImages[cat.id as keyof typeof roomImages]}
               delay={i * 0.1}
+              soldOut={cat.soldOut}
               onReserve={() => handleReserve(cat.name)}
             />
           ))}

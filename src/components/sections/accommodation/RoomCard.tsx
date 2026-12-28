@@ -10,6 +10,7 @@ type RoomCardProps = {
   amenities: string[];
   image: ImageAsset;
   delay?: number;
+  soldOut?: boolean;
   onReserve: () => void;
 };
 
@@ -21,6 +22,7 @@ export function RoomCard({
   amenities,
   image,
   delay = 0,
+  soldOut = false,
   onReserve,
 }: RoomCardProps) {
   return (
@@ -58,9 +60,10 @@ export function RoomCard({
         <button
           type="button"
           onClick={onReserve}
-          className="mt-6 w-full cursor-pointer rounded-full border border-gold-deep px-6 py-2.5 font-body text-sm uppercase tracking-[0.15em] text-gold-deep transition-colors hover:bg-gold-deep hover:text-white"
+          disabled={soldOut}
+          className="mt-6 w-full cursor-pointer rounded-full border border-gold-deep px-6 py-2.5 font-body text-sm uppercase tracking-[0.15em] text-gold-deep transition-colors enabled:hover:bg-gold-deep enabled:hover:text-white disabled:cursor-not-allowed disabled:border-sand disabled:bg-mist disabled:text-stone"
         >
-          Réserver
+          {soldOut ? "Complet" : "Réserver"}
         </button>
       </div>
     </Reveal>

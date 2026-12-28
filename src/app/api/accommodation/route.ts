@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { accommodation } from "@/data/content";
 import { createAccommodationEntry } from "@/integrations/notion";
 
 export async function POST(request: Request) {
@@ -9,6 +10,13 @@ export async function POST(request: Request) {
     return NextResponse.json(
       { error: "Merci de renseigner tous les champs obligatoires." },
       { status: 400 }
+    );
+  }
+
+  if (accommodation.categories.some((cat) => cat.name === roomType && cat.soldOut)) {
+    return NextResponse.json(
+      { error: "Ce type d'hébergement est complet. Merci d'en choisir un autre." },
+      { status: 409 }
     );
   }
 

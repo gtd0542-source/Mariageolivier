@@ -96,6 +96,7 @@ export const accommodation = {
     {
       id: "suite",
       name: "Suite",
+      soldOut: true,
       description:
         "[PLACEHOLDER] Description de la suite — l'expérience la plus exclusive du complexe.",
       capacity: "2-4 personnes",
