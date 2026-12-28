@@ -17,6 +17,9 @@ export function getNotionClient(): Client {
 
 export function buildWhatsAppLink(rawPhone: string): string {
   const digitsOnly = rawPhone.replace(/[^\d]/g, "");
+  // Numéro déjà international (+33…, 0033…) : on garde son propre indicatif.
+  if (rawPhone.trim().startsWith("+")) return `https://wa.me/${digitsOnly}`;
+  if (digitsOnly.startsWith("00")) return `https://wa.me/${digitsOnly.slice(2)}`;
   const withCountryCode = digitsOnly.startsWith(whatsapp.countryCode)
     ? digitsOnly
     : `${whatsapp.countryCode}${digitsOnly.replace(/^0+/, "")}`;
